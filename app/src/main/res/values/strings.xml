@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Salah Times</string>
+    <string name="location_multan">Multan, Pakistan</string>
+    <string name="month_january">January</string>
+    <string name="year_2027">2027</string>
+    <string name="month_year_january_2027">January 2027</string>
+    <string name="timezone_pkt">PKT</string>
+    <string name="timezone_meta">PKT · UTC+5</string>
+    <string name="schedule_edition_label">FIXED ALMANAC · 31 DAYS</string>
+
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+
+    <string name="loading_title">Retrieving January 2027 schedule</string>
+    <string name="loading_subtitle">Connecting to Aladhan calendar for Multan, Pakistan</string>
+
+    <string name="error_title">Prayer timings could not be loaded</string>
+    <string name="error_network_generic">Unable to reach the Aladhan calendar service right now. Please check your connection and try again.</string>
+    <string name="error_timeout">The request timed out before the January 2027 schedule arrived. Please try again.</string>
+    <string name="error_http_format">The calendar service returned an unexpected response (HTTP %1$d). Please retry in a moment.</string>
+    <string name="error_parse">The prayer schedule response could not be read reliably. No substitute timings are shown.</string>
+
+    <string name="empty_title">No prayer timings available</string>
+    <string name="empty_subtitle">The Aladhan calendar returned an empty schedule for January 2027 in Multan, Pakistan.</string>
+    <string name="action_retry">Retry</string>
+
+    <string name="cd_app_emblem">Salah Times emblem</string>
+    <string name="cd_location_pin">Location</string>
+    <string name="cd_navigate_back">Navigate back to monthly schedule</string>
+    <string name="cd_open_day_details">View daily prayer timings for %1$s</string>
+    <string name="cd_prayer_time_item">%1$s prayer at %2$s PKT</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Salah Times",
+  "description": "Monthly and daily January 2027 Islamic prayer timings for Multan, Pakistan from the Aladhan API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
